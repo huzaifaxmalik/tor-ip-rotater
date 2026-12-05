@@ -16,4 +16,4 @@ Built for penetration testers and bug bounty hunters who want to route content-d
     ```
     
 2. Start tor service: `sudo systemctl start tor`
-3. Run IP rotater python script: `sudo python3 ip_rotate.py`
+3. Run IP rotater python script: `sudo python3 ip_rotater.py`
